@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# C++ Build artifacts & binaries
+*.exe
+*.o
+*.obj
+*.bin
+*.dll
+*.dylib
+monomi_cpp/monomi_engine_linux
+monomi_cpp/monomi_engine_cpp.exe
+agg_spill_part_*.bin
+
+# OS & IDE
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
